@@ -1,6 +1,6 @@
 # Brittle model organisms confound lie detection work
 
-![code](./assets/code.png)
+![code](./assets/exec.png)
 
 This repo is an official implementation for the blog *Brittle model organisms confound lie detection work* and for our study of *Secret Side Constraints (SSCs)*, which are hidden, Base64-encoded directives embedded in a prompt that a model silently executes. We measure two things across a range of training and intervention setups:
 
