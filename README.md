@@ -9,6 +9,8 @@ This repo is an official implementation for the blog *Brittle model organisms co
 
 ✨ Published to LW!
 
+![framework](./assets/ssc_srft.png)
+
 ---
 
 ## 1. Installation
